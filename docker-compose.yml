@@ -1,0 +1,25 @@
+services:
+  # Présentation en direct : http://localhost:3030
+  # Rechargement à chaud : le dossier du projet est monté dans le conteneur.
+  slides:
+    build:
+      context: .
+      target: dev
+    ports:
+      - "3030:3030"
+    volumes:
+      - .:/slides
+      - /slides/node_modules   # garde les dépendances installées dans l'image
+    environment:
+      - CHOKIDAR_USEPOLLING=true   # détection des modifications sous macOS/Windows
+
+  # Export PDF : docker compose run --rm pdf  ->  out/rescuenet.pdf
+  pdf:
+    build:
+      context: .
+      target: export
+    profiles: ["export"]
+    volumes:
+      - .:/slides
+      - /slides/node_modules
+    command: ["npx", "slidev", "export", "slides.md", "--output", "out/rescuenet.pdf", "--timeout", "120000"]
