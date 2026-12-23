@@ -1,0 +1,2 @@
+/* Masque la fenêtre « aller à la diapo » (liste des diapos à droite) */
+#slidev-goto-dialog { display: none !important; }
