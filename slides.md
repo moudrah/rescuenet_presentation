@@ -429,26 +429,30 @@ layout: intro
 
 <ZoomCanvas
   src="/exigences.jpg"
-  :ratio="1.5099"
+  :ratio="1.875"
   :step="$clicks"
   :steps="[
     [0, 0, 1, 1],
-    [0.015, 0.12, 0.48, 0.50],
-    [0.015, 0.48, 0.48, 0.90],
-    [0.42, 0.12, 0.99, 0.58],
-    [0.42, 0.52, 0.99, 0.98],
+    [0, 0.15, 0.40, 0.72],
+    [0, 0.64, 0.42, 1],
+    [0.38, 0.15, 0.62, 0.72],
+    [0.38, 0.60, 0.62, 1],
+    [0.58, 0.15, 1, 0.72],
+    [0.58, 0.64, 1, 1],
     [0, 0, 1, 1]
   ]"
   :captions="[
-    'Diagramme d\'exigences SysML : 1 racine, 3 familles (6 C, 17 EF, 9 ENF)',
-    'Contraintes et besoins fonctionnels : montée en puissance, signalement, sources, carte',
-    'Contraintes : réseaux, données, calendrier ; mode dégradé et météo',
-    'Synthèse et décision ; besoins non fonctionnels',
-    'Affectation, scénarios, jumeau, détection ; performance et «refine»',
+    'Diagramme d\'exigences SysML : 1 exigence racine, 5 familles et leurs sous-exigences',
+    'Collecte des informations et Sécurité et résilience : signalements, localisation, accès, mode dégradé',
+    'Qualité des informations (dérivée) et cas de test F7 : panne technique',
+    'Gestion de l\'escalade : pression opérationnelle et niveaux d\'intervention N1 à N4',
+    'Alerte d\'escalade et modèle de pression et d\'alerte',
+    'Aide à la décision et Simulation et anticipation : traçabilité, comparaison, propagation, scénarios',
+    'Explicabilité des recommandations et contraintes de performance',
     'Vue d\'ensemble'
   ]"
 />
-<span v-click="5"></span>
+<span v-click="7"></span>
 
 <BarBottom title="École Nationale Supérieure des Mines de Rabat">
   <Item text="Exigences"></Item>
