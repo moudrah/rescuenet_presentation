@@ -262,8 +262,7 @@ layout: intro
   <div style="color: #bae6fd; font-size: 0.75rem; font-weight: 900; letter-spacing: 3px; margin-bottom: 6px;">PARTIE III</div>
   <div style="color: white; font-size: 0.95rem; font-weight: 700; margin-bottom: 10px;text-align:center">Structure</div>
   <div style="color: #bae6fd; font-size: 0.75rem; line-height: 1.7;">
-    <div>→ Diagramme de contexte</div>
-    <div>→ Blocs (BDD) et blocs internes (IBD)</div>
+    <div>→ Diagramme de définition de blocs (BDD)</div>
   </div>
 </div>
 
@@ -272,9 +271,7 @@ layout: intro
   <div style="color: white; font-size: 0.95rem; font-weight: 700; margin-bottom: 10px;text-align:center">Comportement</div>
   <div style="color: #6ee7b7; font-size: 0.75rem; line-height: 1.7;">
     <div>→ Diagramme de cas d'utilisation</div>
-    <div>→ Diagramme de séquence</div>
     <div>→ Diagramme d'activités</div>
-    <div>→ Diagramme d'états-transitions</div>
   </div>
 </div>
 
@@ -462,19 +459,6 @@ layout: intro
 layout: intro
 ---
 
-## Diagramme de contexte
-
-<div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;margin-top:8px"><div style="background:linear-gradient(135deg,rgba(3,105,161,0.75),rgba(30,58,95,0.75));border-radius:10px;padding:6px 18px"><span style="color:#bae6fd;font-size:0.7rem;font-weight:700;letter-spacing:3px">PARTIE III</span></div><p style="color:#374151;font-size:0.88rem;margin:0">Système et acteurs externes</p></div>
-
-<BarBottom title="École Nationale Supérieure des Mines de Rabat">
-  <Item text="Structure"></Item>
-  <SlideCurrentNo /> / <SlidesTotal />
-</BarBottom>
-
----
-layout: intro
----
-
 ## Diagramme de cas d'utilisation
 
 <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;margin-top:8px"><div style="background:linear-gradient(135deg,rgba(3,105,161,0.75),rgba(30,58,95,0.75));border-radius:10px;padding:6px 18px"><span style="color:#bae6fd;font-size:0.7rem;font-weight:700;letter-spacing:3px">PARTIE III</span></div><p style="color:#374151;font-size:0.88rem;margin:0">Ce que chaque acteur attend du système</p></div>
@@ -561,19 +545,6 @@ layout: intro
 layout: intro
 ---
 
-## Diagramme de blocs internes (IBD)
-
-<div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;margin-top:8px"><div style="background:linear-gradient(135deg,rgba(3,105,161,0.75),rgba(30,58,95,0.75));border-radius:10px;padding:6px 18px"><span style="color:#bae6fd;font-size:0.7rem;font-weight:700;letter-spacing:3px">PARTIE III</span></div><p style="color:#374151;font-size:0.88rem;margin:0">Jumeau numérique et flux entre modules</p></div>
-
-<BarBottom title="École Nationale Supérieure des Mines de Rabat">
-  <Item text="Structure"></Item>
-  <SlideCurrentNo /> / <SlidesTotal />
-</BarBottom>
-
----
-layout: intro
----
-
 ## Diagramme d'activités
 
 <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;margin-top:8px"><div style="background:linear-gradient(135deg,rgba(6,95,70,0.75),rgba(2,44,34,0.75));border-radius:10px;padding:6px 18px"><span style="color:#6ee7b7;font-size:0.7rem;font-weight:700;letter-spacing:3px">PARTIE IV</span></div><p style="color:#374151;font-size:0.88rem;margin:0">Processus d'intervention</p></div>
@@ -635,32 +606,6 @@ layout: intro
 />
 </div>
 <span v-click="11"></span>
-
-<BarBottom title="École Nationale Supérieure des Mines de Rabat">
-  <Item text="Comportement"></Item>
-  <SlideCurrentNo /> / <SlidesTotal />
-</BarBottom>
-
----
-layout: intro
----
-
-## Diagramme de séquence
-
-<div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;margin-top:8px"><div style="background:linear-gradient(135deg,rgba(6,95,70,0.75),rgba(2,44,34,0.75));border-radius:10px;padding:6px 18px"><span style="color:#6ee7b7;font-size:0.7rem;font-weight:700;letter-spacing:3px">PARTIE IV</span></div><p style="color:#374151;font-size:0.88rem;margin:0">Signalement, simulation et décision</p></div>
-
-<BarBottom title="École Nationale Supérieure des Mines de Rabat">
-  <Item text="Comportement"></Item>
-  <SlideCurrentNo /> / <SlidesTotal />
-</BarBottom>
-
----
-layout: intro
----
-
-## Diagramme d'états-transitions
-
-<div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;margin-top:8px"><div style="background:linear-gradient(135deg,rgba(6,95,70,0.75),rgba(2,44,34,0.75));border-radius:10px;padding:6px 18px"><span style="color:#6ee7b7;font-size:0.7rem;font-weight:700;letter-spacing:3px">PARTIE IV</span></div><p style="color:#374151;font-size:0.88rem;margin:0">Niveaux N1 à N4 et mode dégradé</p></div>
 
 <BarBottom title="École Nationale Supérieure des Mines de Rabat">
   <Item text="Comportement"></Item>
