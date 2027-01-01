@@ -488,9 +488,69 @@ layout: intro
 layout: intro
 ---
 
+<ZoomCanvas
+  src="/cas_utilisation.png"
+  :ratio="0.9907"
+  :step="$clicks"
+  :steps="[
+    [0, 0, 1, 1],
+    [0, 0.06, 1, 0.50],
+    [0, 0.44, 1, 0.99],
+    [0, 0, 1, 1]
+  ]"
+  :captions="[
+    'Cas d\'utilisation : 9 acteurs, 14 cas d\'utilisation',
+    'Acteurs principaux : signaler, qualifier le feu, consulter le bilan',
+    'Suivre l\'évolution, décider, simuler, monter en puissance, valider et déployer',
+    'Vue d\'ensemble'
+  ]"
+/>
+<span v-click="3"></span>
+
+<BarBottom title="École Nationale Supérieure des Mines de Rabat">
+  <Item text="Structure"></Item>
+  <SlideCurrentNo /> / <SlidesTotal />
+</BarBottom>
+
+---
+layout: intro
+---
+
 ## Diagramme de définition de blocs (BDD)
 
 <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;margin-top:8px"><div style="background:linear-gradient(135deg,rgba(3,105,161,0.75),rgba(30,58,95,0.75));border-radius:10px;padding:6px 18px"><span style="color:#bae6fd;font-size:0.7rem;font-weight:700;letter-spacing:3px">PARTIE III</span></div><p style="color:#374151;font-size:0.88rem;margin:0">Les 7 modules de RescueNet X.0</p></div>
+
+<BarBottom title="École Nationale Supérieure des Mines de Rabat">
+  <Item text="Structure"></Item>
+  <SlideCurrentNo /> / <SlidesTotal />
+</BarBottom>
+
+---
+layout: intro
+---
+
+<ZoomCanvas
+  src="/bdd.png"
+  :ratio="1.2038"
+  :step="$clicks"
+  :steps="[
+    [0, 0, 1, 1],
+    [0.13, 0.03, 0.52, 0.30],
+    [0.13, 0.31, 0.52, 0.56],
+    [0.34, 0.40, 1, 0.85],
+    [0.05, 0.57, 0.60, 0.99],
+    [0, 0, 1, 1]
+  ]"
+  :captions="[
+    'BDD : le système RescueNet X.0 et ses 7 modules',
+    'M1 Signalement et M2 Qualification : blocs Signalement et Foyer',
+    'M5 Jumeau numérique et M6 Aide à la décision : Observation météo et Scénario',
+    'Affectation, Décision, Journal d\'audit et Transition de niveau',
+    'M3 Ressources, M4 Montée en puissance et M7 Gouvernance',
+    'Vue d\'ensemble'
+  ]"
+/>
+<span v-click="5"></span>
 
 <BarBottom title="École Nationale Supérieure des Mines de Rabat">
   <Item text="Structure"></Item>
